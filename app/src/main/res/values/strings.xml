@@ -1,0 +1,27 @@
+<resources>
+    <string name="default_web_client_id" translatable="false">1061841043820-2he2iuse403vj7jthp1oa4teq4v12q96.apps.googleusercontent.com</string>
+    <string name="app_name" translatable="false">Billing Schedule</string>
+
+    <string name="label_add">Add</string>
+    <string name="label_success">Success</string>
+    <string name="label_client">Client</string>
+    <string name="label_product">Product</string>
+    <string name="label_clients">Clients</string>
+    <string name="label_products">Products</string>
+    <string name="label_incoming_payment">Incoming payment</string>
+    <string name="label_overdue_invoice">Overdue invoice</string>
+    <string name="label_type_of_billing_schedule">Type of billing schedule</string>
+    <string name="label_save">Save</string>
+    <string name="label_select">Select</string>
+    <string name="label_search">Search</string>
+    <string name="label_cancel">Cancel</string>
+    <string name="label_add_new_client">Add new client</string>
+    <string name="label_name_required">Name required</string>
+    <string name="label_name">Name</string>
+    <string name="label_phone">Phone</string>
+    <string name="label_description">Description</string>
+    <string name="label_saving">Saving</string>
+    <string name="label_add_new_product">Add New Product</string>
+    <string name="label_confirmation_delete">Delete this data?</string>
+    <string name="label_price">Price</string>
+</resources>

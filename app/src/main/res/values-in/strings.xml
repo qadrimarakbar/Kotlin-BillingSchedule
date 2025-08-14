@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="label_add">Tambah</string>
+    <string name="label_success">Berhasil</string>
+    <string name="label_client">Pelanggan</string>
+    <string name="label_product">Produk</string>
+    <string name="label_clients">Pelanggan</string>
+    <string name="label_products">Produk</string>
+    <string name="label_incoming_payment">Pembayaran masuk</string>
+    <string name="label_overdue_invoice">Tagihan jatuh tempo</string>
+    <string name="label_type_of_billing_schedule">Jenis jadwal penagihan</string>
+    <string name="label_save">Simpan</string>
+    <string name="label_select">Memilih</string>
+    <string name="label_search">Cari</string>
+    <string name="label_cancel">Batal</string>
+    <string name="label_add_new_client">Buat pelanggan baru</string>
+    <string name="label_name_required">Nama diperlukan</string>
+    <string name="label_name">Nama</string>
+    <string name="label_phone">Telepon</string>
+    <string name="label_description">Deskripsi</string>
+    <string name="label_saving">Menyimpan</string>
+    <string name="label_add_new_product">Buat Produk Baru</string>
+    <string name="label_confirmation_delete">Hapus data ini?</string>
+    <string name="label_price">Harga</string>
+</resources>
